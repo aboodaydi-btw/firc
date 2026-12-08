@@ -12,8 +12,8 @@ FiRC is a lightweight, custom-built init system (PID 1) designed specifically fo
 ### Prerequisites
 To compile FiRC, you need a C++ compiler supporting C++17 and `make`.
 * On Arch Linux: `sudo pacman -S base-devel`
-* On Gentoo: all the tools come preinstalled lol
-* On Debian-based distros: sudo apt install make cmake gcc
+* On Gentoo: all the tools come preinstalled
+* On Debian-based distros: `sudo apt install make cmake gcc`
 
 ### Compilation
 Thanks to the included Makefile, compiling FiRC is a breeze. Just run:
