@@ -22,6 +22,9 @@ Thanks to the included Makefile, compiling FiRC is a breeze. Just run:
 make
 ```
 To install
+
 ```bash
-make install
+sudo make install
 ```
+> [!WARNING]
+> FiRC is in very early stages and should not be packaged in any distribution until the project reaches stability.
